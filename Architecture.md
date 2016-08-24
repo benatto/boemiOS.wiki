@@ -6,5 +6,15 @@ The main goal is impose as less abstractions as we can for application developer
 * Multiplex resources;
 * Grant the requested resource is available;
 * Ensure security protection/permissions (i.e: The requested resource may by accesses by the requester);
-* Attend Hardware Interruptions;
+* Handle Hardware Interruptions;
+
+### Why does BoemiOS choose this architecture?
+
+Basically because it seems nice and we'd like to study how it work and try to model this by ourselves :)
+
+### POSIX compliance
+BoemiOS doesn't intend to be POSIX compliant as it'd need to implement several abstraction layers on kernel side, however there's plans to implement a library which emulates POSIX, at least on its basic aspects. This library layer will be usefull when porting existing applications which relies on POSIX interface to work.
+
+### Next chapters
+We're writing this documentation on the fly, so more detailed stuff may be added at any moment.
 
